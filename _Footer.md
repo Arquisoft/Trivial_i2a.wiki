@@ -8,6 +8,7 @@ We have to write the documentation:
 - View points / views -> Adán
 - tests for the code -> Diego
 - Help documentation and do more questions -> Elías
+- ScalaDoc -> Rubén
 
  **For all of us**: Everybody should write at least 5 questions in the specific format; except Elías, that should write more.
 
