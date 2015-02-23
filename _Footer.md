@@ -11,3 +11,5 @@ We have to write the documentation:
 
  **For all of us**: Everybody should write at least 5 questions in the specific format; except Elías, that should write more.
 
+REMEMBER THAT WE HAVE TO DO EVERYTHING FINISHED THIS FRIDAY!
+
