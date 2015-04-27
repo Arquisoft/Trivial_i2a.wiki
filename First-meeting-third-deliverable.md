@@ -1,4 +1,4 @@
-### Hello, this are the tasks for the following deliverable:### 
+### Hello, this are the tasks for the following deliverable:
 
 1. Web page and documentation - CHARO
 2. Help with logic - REBOR
